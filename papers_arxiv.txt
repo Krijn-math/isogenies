@@ -1,8 +1,11 @@
+divisibility of the coefficients of drinfeld modular polynomials;;;florian breuer, fabien pazuki;;;2611.37048;;;last_week;;;none;;;2026-11-27
+unexpected isogenies and isomorphisms between quotients of modular and shimura curves;;;nikola adžaga, oana pădurariu, frederick saia;;;2611.36132;;;last_week;;;none;;;2026-11-26
+a recurrence characterization of supersingular legendre curves and a product-trace identity for 2-isogeny cycles;;;juan jesús león, vicente muñoz;;;2611.36130;;;last_week;;;none;;;2026-11-26
 simple ordinary geometrically split abelian varieties over finite fields;;;s. a. novoselov;;;2611.33638;;;last_week;;;none;;;2026-11-25
-matrix criteria for mordell--weil ranks of quartic twists of y²=x³+x with root number −1;;;debajyoti de;;;2611.31473;;;last_week;;;none;;;2026-11-23
-modularity of heegner cycles and arithmetic inner products on kuga-sato varieties;;;tuoping du;;;2611.31153;;;last_week;;;none;;;2026-11-23
-hypergeometric abelian surfaces and triangle-group levels;;;devendra tiwari;;;2611.30864;;;last_week;;;none;;;2026-11-23
-ℂ(t) has the strict order property;;;spencer dembner, cole franklin;;;2611.30227;;;last_week;;;none;;;2026-11-23
+matrix criteria for mordell--weil ranks of quartic twists of y²=x³+x with root number −1;;;debajyoti de;;;2611.31473;;;last_month;;;none;;;2026-11-23
+modularity of heegner cycles and arithmetic inner products on kuga-sato varieties;;;tuoping du;;;2611.31153;;;last_month;;;none;;;2026-11-23
+hypergeometric abelian surfaces and triangle-group levels;;;devendra tiwari;;;2611.30864;;;last_month;;;none;;;2026-11-23
+ℂ(t) has the strict order property;;;spencer dembner, cole franklin;;;2611.30227;;;last_month;;;none;;;2026-11-23
 rank-two twists of the fermat cubic with 3-primary tate--shafarevich group (ℤ/3ℤ)²ᵐ;;;hongfeng wu, li zhu;;;2611.29541;;;last_month;;;none;;;2026-11-22
 incidence correspondences and chow motives in the symplectic (z/2z)4-k3 locus;;;sixuan gu;;;2611.27800;;;last_month;;;none;;;2026-11-20
 splitting types of richelot isogenies over finite fields and a newform of weight four;;;hung dang;;;2611.27775;;;last_month;;;none;;;2026-11-20
@@ -95,6 +98,3 @@ classification of the rank of a certain family of elliptic curves;;;arkabrata gh
 minimal degree of an isogeny between a supersingular elliptic curve and its conjugate;;;yves aubry, roger oyono, christelle vincent;;;2607.14624;;;last_year;;;none;;;2026-07-16
 the spine: a supersingular highway;;;taha hedayat, renate scheidler, sarah arpin;;;2607.14572;;;last_year;;;none;;;2026-07-16
 exact classification of elliptic curves y²=x³−pqx with rank 0 and trivial §ha[2];;;arkabrata ghosh, paul m. voutier;;;2607.14033;;;last_year;;;none;;;2026-07-15
-holomorphic symplectic geometry of elliptic surfaces;;;jun-muk hwang, guolei zhong;;;2607.10375;;;last_year;;;none;;;2026-07-11
-weights and characters for affine hecke algebras;;;maximilien j. mackie;;;2607.10010;;;last_year;;;none;;;2026-07-10
-algebraic modelings of the supersingular isogeny problem;;;alessio caminata, andrea sanguineti, silvia sconza;;;2607.05160;;;last_year;;;none;;;2026-07-06
