@@ -45,6 +45,8 @@ html_content = response.text
 soup = BeautifulSoup(html_content, "html.parser")
 
 search_results = soup.find_all("div", class_="mb-4")
+if not search_results:
+    raise SystemExit("No eprint results parsed; refusing to overwrite papers_eprint.txt")
 total = len(search_results)
 
 file_name = f"papers_eprint.txt"

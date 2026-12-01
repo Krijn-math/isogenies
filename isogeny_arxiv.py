@@ -51,6 +51,8 @@ assert response.status_code == 200
 root = ET.fromstring(response.content)
 
 search_results = root.findall(ATOM + "entry")
+if not search_results:
+    raise SystemExit("No arXiv results parsed; refusing to overwrite papers_arxiv.txt")
 total = len(search_results)
 
 file_name = f"papers_arxiv.txt"
