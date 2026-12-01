@@ -46,6 +46,14 @@ soup = BeautifulSoup(html_content, "html.parser")
 
 search_results = soup.find_all("div", class_="mb-4")
 if not search_results:
+    # Dump what we actually received so the Actions log shows why parsing failed
+    print("Final URL:", response.url)
+    print("Status:", response.status_code)
+    print("Response headers:", dict(response.headers))
+    print("Body length:", len(html_content))
+    print("Page title:", soup.title.string if soup.title else None)
+    print("Body (first 3000 chars):")
+    print(html_content[:3000])
     raise SystemExit("No eprint results parsed; refusing to overwrite papers_eprint.txt")
 total = len(search_results)
 
