@@ -1,6 +1,6 @@
+qt-klpt^2: shorter isogeny chains in dimension two from qlapoti-type norm equations;;;jonathan komada eriksen, riccardo invernizzi, frederik vercauteren;;;2026/3108;;;last_week;;;none;;;2026-12-02
 on weak keys of poke;;;tomoki moriya;;;2026/1002;;;last_week;;;none;;;2026-12-01
 sqisign with fixed-precision integer arithmetic and compact quaternion algorithms;;;won kim, jeonghwan lee, hyeonhak kim, hyunwoo yoo, changmin lee;;;2026/1031;;;last_week;;;none;;;2026-11-30
-qt-klpt^2: shorter isogeny chains in dimension two from qlapoti-type norm equations;;;jonathan komada eriksen, riccardo invernizzi, frederik vercauteren;;;2026/3108;;;last_week;;;none;;;2026-11-29
 isogeny transports of the boneh-franklin map: fibre distributions and explicit inversion;;;daniil sizikov, david kumallagov;;;2026/3097;;;last_week;;;none;;;2026-11-28
 cryptanalysis of higher-dimensional module actions via twisting and genus theory;;;jonathan komada eriksen, riccardo invernizzi, alessandro sferlazza, parsa tasbihgou, frederik vercauteren;;;2026/3096;;;last_week;;;none;;;2026-11-28
 an analysis of a weakened version of prism;;;jolijn cottaar, steven d. galbraith, luciano maino, monika trimoska;;;2026/906;;;last_week;;;none;;;2026-11-27
