@@ -3,7 +3,7 @@ jacobian quotients and eisenstein-type congruences on triangular modular curves;
 connected components of the rational richelot isogeny graph of superspecial abelian surfaces over a prime field;;;hung dang;;;2612.01492;;;last_week;;;none;;;2026-12-01
 unobstructed deformation rings, residual ramification, and modular degrees in the level aspect;;;bartu bingol;;;2611.41465;;;last_week;;;none;;;2026-11-30
 the zilber-pink conjecture for curves in y(1)³;;;georgios papas;;;2611.39180;;;last_week;;;none;;;2026-11-29
-divisibility of the coefficients of drinfeld modular polynomials;;;florian breuer, fabien pazuki;;;2611.37048;;;last_week;;;none;;;2026-11-27
+divisibility of the coefficients of drinfeld modular polynomials;;;florian breuer, fabien pazuki;;;2611.37048;;;last_month;;;none;;;2026-11-27
 unexpected isogenies and isomorphisms between quotients of modular and shimura curves;;;nikola adžaga, oana pădurariu, frederick saia;;;2611.36132;;;last_month;;;none;;;2026-11-26
 a recurrence characterization of supersingular legendre curves and a product-trace identity for 2-isogeny cycles;;;juan jesús león, vicente muñoz;;;2611.36130;;;last_month;;;none;;;2026-11-26
 simple ordinary geometrically split abelian varieties over finite fields;;;s. a. novoselov;;;2611.33638;;;last_month;;;none;;;2026-11-25
