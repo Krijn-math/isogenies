@@ -1,9 +1,12 @@
+hypersolver: asymptotically and concretely accelerating the delfs–galbraith attack using isogeny ladders;;;lorenz panny, ryan rueger, alessandro sferlazza, aleksei udovenko;;;2026/1823;;;last_week;;;none;;;2026-12-03
 qt-klpt^2: shorter isogeny chains in dimension two from qlapoti-type norm equations;;;jonathan komada eriksen, riccardo invernizzi, frederik vercauteren;;;2026/3108;;;last_week;;;none;;;2026-12-02
+concretely accelerating the claw-search attack on the endomorphism ring problem;;;maher mamah, david jao;;;2026/3138;;;last_week;;;none;;;2026-12-01
 on weak keys of poke;;;tomoki moriya;;;2026/1002;;;last_week;;;none;;;2026-12-01
+refined complexity of supersingular isogeny path finding via smooth cyclic isogenies;;;zexuan qian;;;2026/3122;;;last_week;;;none;;;2026-11-30
 sqisign with fixed-precision integer arithmetic and compact quaternion algorithms;;;won kim, jeonghwan lee, hyeonhak kim, hyunwoo yoo, changmin lee;;;2026/1031;;;last_week;;;none;;;2026-11-30
 isogeny transports of the boneh-franklin map: fibre distributions and explicit inversion;;;daniil sizikov, david kumallagov;;;2026/3097;;;last_week;;;none;;;2026-11-28
 cryptanalysis of higher-dimensional module actions via twisting and genus theory;;;jonathan komada eriksen, riccardo invernizzi, alessandro sferlazza, parsa tasbihgou, frederik vercauteren;;;2026/3096;;;last_week;;;none;;;2026-11-28
-an analysis of a weakened version of prism;;;jolijn cottaar, steven d. galbraith, luciano maino, monika trimoska;;;2026/906;;;last_week;;;none;;;2026-11-27
+an analysis of a weakened version of prism;;;jolijn cottaar, steven d. galbraith, luciano maino, monika trimoska;;;2026/906;;;last_month;;;none;;;2026-11-27
 principally polarized superspecial surfaces over prime fields: counts and isogeny graphs;;;bin wang, wei yu, tingyu xing, song tian, kunpeng wang;;;2026/3018;;;last_month;;;none;;;2026-11-24
 four dimensions strike back: fast isogeny computation via special automorphisms;;;jianming lin, chang-an zhao, yuhao zheng;;;2026/2983;;;last_month;;;none;;;2026-11-23
 algorithms for solving the isogeny problem with orientations;;;maria corte-real santos, arthur herlédan le merdy, joseph macula, michael meyer, travis morrison, eli orvis;;;2026/1219;;;last_month;;;none;;;2026-11-22
@@ -14,8 +17,8 @@ an improvement to the klpt2 algorithm;;;abel laval;;;2026/2862;;;last_month;;;no
 eclipse: strongly unforgeable isogeny signatures from the prime-degree variant of prism;;;dustin ray;;;2026/2312;;;last_month;;;none;;;2026-11-13
 a new class of prfs and efficient vrfs from isogeny-based group actions;;;junbo yang, willy susilo, dung hoang duong, partha sarathi roy, yannan li, kazuhide fukushima, shinsaku kiyomoto;;;2026/2856;;;last_month;;;none;;;2026-11-10
 an improved algorithm to solve the isogeny problem in dimension 2 with precomputation;;;maria corte-real santos;;;2026/2808;;;last_month;;;none;;;2026-11-06
-vectorized (2, 2)-isogenies in the theta model using avx-512 and applications to sqisign;;;marius a. aardal, diego f.  aranha, patrick longa, giacomo pope;;;2026/2773;;;last_month;;;none;;;2026-11-04
-qlapoty: improved analysis and eﬃciency for quaternionic ideal to isogeny transformation;;;max duparc, antonin leroux, sina schaeffler;;;2026/1700;;;last_month;;;none;;;2026-11-04
+vectorized (2, 2)-isogenies in the theta model using avx-512 and applications to sqisign;;;marius a. aardal, diego f.  aranha, patrick longa, giacomo pope;;;2026/2773;;;last_year;;;none;;;2026-11-04
+qlapoty: improved analysis and eﬃciency for quaternionic ideal to isogeny transformation;;;max duparc, antonin leroux, sina schaeffler;;;2026/1700;;;last_year;;;none;;;2026-11-04
 revisiting accountability in accountable tracing signatures;;;rei naito, kyoichi asano, keita emura;;;2026/2718;;;last_year;;;none;;;2026-11-02
 spider: a faster and smaller identity-based signature from isogenies;;;tako boris fouotsa, gustave tchoffo saah;;;2026/2701;;;last_year;;;none;;;2026-10-30
 complexity analysis and security implications of the new isogeny-path algorithm;;;maher mamah;;;2026/1821;;;last_year;;;none;;;2026-10-30
@@ -67,7 +70,6 @@ oaep† transform in the post-quantum world;;;you lyu, shengli liu, shuai han, b
 fault injection attacks on torsion masking;;;valerie gilchrist, yi-fu lai, michael meyer;;;2026/1944;;;last_year;;;none;;;2026-09-09
 pushforward problems and applications to isogeny-based cryptography;;;luciano maino, christophe petit;;;2026/1030;;;last_year;;;none;;;2026-09-09
 updatable public-key encryption from festa;;;andrea basso, tako boris fouotsa, fatna kouider, péter kutas, luciano maino, laurane marco;;;2026/1014;;;last_year;;;none;;;2026-09-08
-hypersolver: asymptotically and concretely accelerating the delfs–galbraith attack using isogeny ladders;;;lorenz panny, ryan rueger, alessandro sferlazza, aleksei udovenko;;;2026/1823;;;last_year;;;none;;;2026-08-28
 dealing haystack: towards trustless haystack in the optimistic setting;;;isabel muñoz, isaac agudo, marco lópez, daniel morales;;;2026/1804;;;last_year;;;none;;;2026-08-26
 perturbation of hankel moment singular values and supersingular endomorphism rings via cvp: a p-adic super-resolution law and a fully computed pipeline;;;radmir isyanov;;;2026/1586;;;last_year;;;none;;;2026-08-22
 compressed post-quantum silent ot from isogenies;;;pouria fallahpour, arthur herlédan le merdy, mahshid riahinia;;;2026/1444;;;last_year;;;none;;;2026-08-20
@@ -96,5 +98,3 @@ wombat: post-quantum blind signature from standard group action assumptions and 
 coral faster isogeny group action for post-quantum nike;;;andrea basso, giacomo borin, ryan rueger, sina schaeffler;;;2026/896;;;last_year;;;none;;;2026-05-07
 and tls lived happily ever after;;;michael scott, gora adj, francisco rodríguez-henríquez;;;2026/779;;;last_year;;;none;;;2026-04-20
 efficient and post-quantum conjunctive dynamic sse with strong privacy guarantees;;;bibhas chandra das, nilanjan datta, avijit dutta, avishek majumder, debdeep mukhopadhyay, sikhar patranabis, subhabrata  samajder, laltu sardar;;;2026/742;;;last_year;;;none;;;2026-04-15
-efficient partially blind signatures from isogenies;;;dung hoang duong, chunpeng ge, xuan thanh khuc, willy susilo;;;2026/692;;;last_year;;;none;;;2026-04-08
-multivariate witness-hiding adaptor signatures;;;ayush meshram, ayush banerjee;;;2026/690;;;last_year;;;none;;;2026-04-08
