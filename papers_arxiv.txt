@@ -1,6 +1,6 @@
 torsion points of spectral curves, marked two-valued groups and elliptic r-matrices;;;victor m. buchstaber;;;2612.13638;;;last_week;;;none;;;2026-12-08
 the size of the isogeny class of an ordinary drinfeld module over a finite field;;;jeff achter, amie lightfoot;;;2612.12215;;;last_week;;;none;;;2026-12-07
-hilbert's tenth problem over totally real number fields;;;ashay burungale, manjul bhargava;;;2612.08971;;;last_week;;;none;;;2026-12-05
+hilbert's tenth problem over totally real number fields;;;ashay burungale, manjul bhargava;;;2612.08971;;;last_month;;;none;;;2026-12-05
 jacobian quotients and eisenstein-type congruences on triangular modular curves;;;devendra tiwari;;;2612.01909;;;last_month;;;none;;;2026-12-01
 connected components of the rational richelot isogeny graph of superspecial abelian surfaces over a prime field;;;hung dang;;;2612.01492;;;last_month;;;none;;;2026-12-01
 unobstructed deformation rings, residual ramification, and modular degrees in the level aspect;;;bartu bingol;;;2611.41465;;;last_month;;;none;;;2026-11-30
