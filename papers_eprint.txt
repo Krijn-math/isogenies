@@ -1,23 +1,26 @@
+gordias: a verifiable delay function from richelot isogeny chains;;;aritra das, debayan gupta, arup mondal, mihir more;;;2026/3346;;;last_week;;;none;;;2026-12-13
+fastpoké-4d: efficient and secure public-key encryption via four-dimensional isogenies;;;jianming lin, kaizhan lin, saiyu wang, chang-an zhao, yuhao zheng;;;2026/3344;;;last_week;;;none;;;2026-12-13
+four dimensions strike back: fast isogeny computation via special automorphisms;;;jianming lin, chang-an zhao, yuhao zheng;;;2026/2983;;;last_week;;;none;;;2026-12-13
+improving the efficiency of 4-dimensional sqisign;;;dustin ray, paulo l. barreto;;;2026/2906;;;last_week;;;none;;;2026-12-12
+unconditional supersingular endomorphism search with explicit polylogarithmic overhead;;;zexuan qian;;;2026/3298;;;last_week;;;none;;;2026-12-10
+sqisigntriangle: isogeny-based signatures via modular degree challenges;;;bin wang, wei yu, tingyu xing, wenbiao chen, kaizhan lin, yi-fu lai, jiaxuan qu, xiuyu qiu, song tian, kunpeng wang;;;2026/3293;;;last_week;;;none;;;2026-12-10
 concretely accelerating the claw-search attack on the endomorphism ring problem;;;maher mamah, david jao;;;2026/3138;;;last_week;;;none;;;2026-12-10
 refined complexity of supersingular isogeny path finding via smooth cyclic isogenies;;;zexuan qian;;;2026/3122;;;last_week;;;none;;;2026-12-10
-improving the efficiency of 4-dimensional sqisign;;;dustin ray, paulo l. barreto;;;2026/2906;;;last_week;;;none;;;2026-12-08
 hypersolver: asymptotically and concretely accelerating the delfs–galbraith attack using isogeny ladders;;;lorenz panny, ryan rueger, alessandro sferlazza, aleksei udovenko;;;2026/1823;;;last_week;;;none;;;2026-12-08
 eℓℓpoly: on ℓ−polynomials for isogeny-based cryptography and zk-snarks;;;mohamadou sall, m. anwar hasan;;;2026/3241;;;last_week;;;none;;;2026-12-07
 space-efficient quantum algorithm for the csidh group action;;;xiuyu qiu, wei yu, kunpeng wang, jinkun xu, kaixian tang;;;2026/3238;;;last_week;;;none;;;2026-12-07
-an improvement to the klpt2 algorithm;;;abel laval;;;2026/2862;;;last_week;;;none;;;2026-12-05
+an improvement to the klpt2 algorithm;;;abel laval;;;2026/2862;;;last_month;;;none;;;2026-12-05
 nacre: non-transferable anonymous credentials with optional anonymity revocation from supersingular elliptic-curve isogenies;;;paulo l. barreto, lucas c. cardoso, dustin ray, marcos a. simplicio jr.;;;2026/3203;;;last_month;;;none;;;2026-12-04
 qt-klpt^2: shorter isogeny chains in dimension two from qlapoti-type norm equations;;;jonathan komada eriksen, riccardo invernizzi, frederik vercauteren;;;2026/3108;;;last_month;;;none;;;2026-12-02
 on weak keys of poke;;;tomoki moriya;;;2026/1002;;;last_month;;;none;;;2026-12-01
 sqisign with fixed-precision integer arithmetic and compact quaternion algorithms;;;won kim, jeonghwan lee, hyeonhak kim, hyunwoo yoo, changmin lee;;;2026/1031;;;last_month;;;none;;;2026-11-30
 isogeny transports of the boneh-franklin map: fibre distributions and explicit inversion;;;daniil sizikov, david kumallagov;;;2026/3097;;;last_month;;;none;;;2026-11-28
 cryptanalysis of higher-dimensional module actions via twisting and genus theory;;;jonathan komada eriksen, riccardo invernizzi, alessandro sferlazza, parsa tasbihgou, frederik vercauteren;;;2026/3096;;;last_month;;;none;;;2026-11-28
-an analysis of a weakened version of prism;;;jolijn cottaar, steven d. galbraith, luciano maino, monika trimoska;;;2026/906;;;last_month;;;none;;;2026-11-27
 principally polarized superspecial surfaces over prime fields: counts and isogeny graphs;;;bin wang, wei yu, tingyu xing, song tian, kunpeng wang;;;2026/3018;;;last_month;;;none;;;2026-11-24
-four dimensions strike back: fast isogeny computation via special automorphisms;;;jianming lin, chang-an zhao, yuhao zheng;;;2026/2983;;;last_month;;;none;;;2026-11-23
 algorithms for solving the isogeny problem with orientations;;;maria corte-real santos, arthur herlédan le merdy, joseph macula, michael meyer, travis morrison, eli orvis;;;2026/1219;;;last_month;;;none;;;2026-11-22
 mike for beginners;;;michael meyer, krĳn reĳnders;;;2026/2967;;;last_month;;;none;;;2026-11-20
 generic construction of public-key encryption with bidirectional keyword search;;;riku matsui, keita emura;;;2026/2945;;;last_month;;;none;;;2026-11-19
-eclipse: strongly unforgeable isogeny signatures from the prime-degree variant of prism;;;dustin ray;;;2026/2312;;;last_month;;;none;;;2026-11-13
+eclipse: strongly unforgeable isogeny signatures from the prime-degree variant of prism;;;dustin ray;;;2026/2312;;;last_year;;;none;;;2026-11-13
 a new class of prfs and efficient vrfs from isogeny-based group actions;;;junbo yang, willy susilo, dung hoang duong, partha sarathi roy, yannan li, kazuhide fukushima, shinsaku kiyomoto;;;2026/2856;;;last_year;;;none;;;2026-11-10
 an improved algorithm to solve the isogeny problem in dimension 2 with precomputation;;;maria corte-real santos;;;2026/2808;;;last_year;;;none;;;2026-11-06
 vectorized (2, 2)-isogenies in the theta model using avx-512 and applications to sqisign;;;marius a. aardal, diego f.  aranha, patrick longa, giacomo pope;;;2026/2773;;;last_year;;;none;;;2026-11-04
@@ -94,7 +97,4 @@ isogeny-based signatures with randomizable keys;;;andrea basso, giacomo borin, m
 δ-sqisign: a new isogeny-based signature scheme using degree challenges;;;kohei nakagawa, ryo yoshizumi;;;2026/1166;;;last_year;;;none;;;2026-06-04
 a computational framework for principally polarized abelian varieties and applications;;;maria corte-real santos, etienne piasecki, benjamin wesolowski;;;2026/1142;;;last_year;;;none;;;2026-06-02
 toward zksnark-assisted isogeny-based cryptography;;;yi-fu lai, luciano maino;;;2026/1096;;;last_year;;;none;;;2026-05-29
-∆-sqisign:  a new isogeny-based signature scheme using degree challenges;;;kohei nakagawa, ryo yoshizumi;;;2026/852;;;last_year;;;none;;;2026-05-18
 wombat: post-quantum blind signature from standard group action assumptions and more;;;lucjan hanzlik, yi-fu lai, eugenio paracucchi, edoardo persichetti;;;2026/928;;;last_year;;;none;;;2026-05-11
-coral faster isogeny group action for post-quantum nike;;;andrea basso, giacomo borin, ryan rueger, sina schaeffler;;;2026/896;;;last_year;;;none;;;2026-05-07
-and tls lived happily ever after;;;michael scott, gora adj, francisco rodríguez-henríquez;;;2026/779;;;last_year;;;none;;;2026-04-20
