@@ -1,3 +1,4 @@
+a note on the security proof of sqisign;;;maher mamah, david jao;;;2026/1775;;;last_week;;;none;;;2026-12-14
 gordias: a verifiable delay function from richelot isogeny chains;;;aritra das, debayan gupta, arup mondal, mihir more;;;2026/3346;;;last_week;;;none;;;2026-12-13
 fastpoké-4d: efficient and secure public-key encryption via four-dimensional isogenies;;;jianming lin, kaizhan lin, saiyu wang, chang-an zhao, yuhao zheng;;;2026/3344;;;last_week;;;none;;;2026-12-13
 four dimensions strike back: fast isogeny computation via special automorphisms;;;jianming lin, chang-an zhao, yuhao zheng;;;2026/2983;;;last_week;;;none;;;2026-12-13
@@ -6,9 +7,9 @@ unconditional supersingular endomorphism search with explicit polylogarithmic ov
 sqisigntriangle: isogeny-based signatures via modular degree challenges;;;bin wang, wei yu, tingyu xing, wenbiao chen, kaizhan lin, yi-fu lai, jiaxuan qu, xiuyu qiu, song tian, kunpeng wang;;;2026/3293;;;last_week;;;none;;;2026-12-10
 concretely accelerating the claw-search attack on the endomorphism ring problem;;;maher mamah, david jao;;;2026/3138;;;last_week;;;none;;;2026-12-10
 refined complexity of supersingular isogeny path finding via smooth cyclic isogenies;;;zexuan qian;;;2026/3122;;;last_week;;;none;;;2026-12-10
-hypersolver: asymptotically and concretely accelerating the delfs–galbraith attack using isogeny ladders;;;lorenz panny, ryan rueger, alessandro sferlazza, aleksei udovenko;;;2026/1823;;;last_week;;;none;;;2026-12-08
-eℓℓpoly: on ℓ−polynomials for isogeny-based cryptography and zk-snarks;;;mohamadou sall, m. anwar hasan;;;2026/3241;;;last_week;;;none;;;2026-12-07
-space-efficient quantum algorithm for the csidh group action;;;xiuyu qiu, wei yu, kunpeng wang, jinkun xu, kaixian tang;;;2026/3238;;;last_week;;;none;;;2026-12-07
+hypersolver: asymptotically and concretely accelerating the delfs–galbraith attack using isogeny ladders;;;lorenz panny, ryan rueger, alessandro sferlazza, aleksei udovenko;;;2026/1823;;;last_month;;;none;;;2026-12-08
+eℓℓpoly: on ℓ−polynomials for isogeny-based cryptography and zk-snarks;;;mohamadou sall, m. anwar hasan;;;2026/3241;;;last_month;;;none;;;2026-12-07
+space-efficient quantum algorithm for the csidh group action;;;xiuyu qiu, wei yu, kunpeng wang, jinkun xu, kaixian tang;;;2026/3238;;;last_month;;;none;;;2026-12-07
 an improvement to the klpt2 algorithm;;;abel laval;;;2026/2862;;;last_month;;;none;;;2026-12-05
 nacre: non-transferable anonymous credentials with optional anonymity revocation from supersingular elliptic-curve isogenies;;;paulo l. barreto, lucas c. cardoso, dustin ray, marcos a. simplicio jr.;;;2026/3203;;;last_month;;;none;;;2026-12-04
 qt-klpt^2: shorter isogeny chains in dimension two from qlapoti-type norm equations;;;jonathan komada eriksen, riccardo invernizzi, frederik vercauteren;;;2026/3108;;;last_month;;;none;;;2026-12-02
@@ -62,7 +63,6 @@ quantum security analysis of unrestricted isogeny-based group actions;;;xavier b
 spritz: a short prism-based threshold signature via zero-knowledge proof;;;hyeonhak kim, won kim, changmin lee;;;2026/945;;;last_year;;;none;;;2026-09-28
 dimension-4 sqisign at round-3 parameters: sizes and costs of the compact format;;;dustin ray;;;2026/2221;;;last_year;;;none;;;2026-09-26
 on the multi-user security of csi-fish with tight reductions;;;seunghoon lee, maher mamah, bruno sterner;;;2026/2216;;;last_year;;;none;;;2026-09-25
-a note on the security proof of sqisign;;;maher mamah, david jao;;;2026/1775;;;last_year;;;none;;;2026-09-23
 new algorithms for quaternion ideals in sqisign;;;antonin leroux, sina schaeffler;;;2026/2153;;;last_year;;;none;;;2026-09-22
 filtered supersingular isogeny counts and exact-coset response existence;;;ti-hong qin, hong-yu tang, zong-bin wang, wen-lun pan;;;2026/1974;;;last_year;;;none;;;2026-09-20
 δ-klpt⁺: improved norm bounds for the quaternion isogeny path problem and an application to ring signatures;;;kohei nakagawa, hiroshi onuki;;;2026/2108;;;last_year;;;none;;;2026-09-19
