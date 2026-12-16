@@ -1,3 +1,4 @@
+gelfand hecke algebras: rigidity, classification and generalized satake isomorphism;;;zhiyu zhang;;;2612.25018;;;last_week;;;none;;;2026-12-15
 prescribing the parity of partition numbers;;;ken ono;;;2612.23506;;;last_week;;;none;;;2026-12-15
 avxmike: accelerating mike with avx-512 on x86 processors;;;yunqi wen, zhi hu, xuzhe liu;;;2612.21485;;;last_week;;;none;;;2026-12-14
 characters of prime order with isomorphic inductions;;;yuta katayama, sho yoshikawa;;;2612.20753;;;last_week;;;none;;;2026-12-13
@@ -97,4 +98,3 @@ intensional semantics for comparison problems in arithmetic geometry;;;r. laniew
 frobenius--tschirnhausen ampleness;;;raymond cheng, emre alp özavcı;;;2608.11304;;;last_year;;;none;;;2026-08-11
 richardson volume models for skew schur and skew schur p/q-functions;;;khai-hoan nguyen-dang, with an appendix by zhenpeng wang;;;2608.10516;;;last_year;;;none;;;2026-08-11
 exact sequences of fundamental group schemes for g-torsors;;;lingguang li, hao wang;;;2608.09757;;;last_year;;;none;;;2026-08-10
-peels of equilateral triangulated surfaces;;;alberto verjovsky;;;2609.26196;;;last_year;;;none;;;2026-08-10
