@@ -1,8 +1,10 @@
+prescribing the parity of partition numbers;;;ken ono;;;2612.23506;;;last_week;;;none;;;2026-12-15
+avxmike: accelerating mike with avx-512 on x86 processors;;;yunqi wen, zhi hu, xuzhe liu;;;2612.21485;;;last_week;;;none;;;2026-12-14
 characters of prime order with isomorphic inductions;;;yuta katayama, sho yoshikawa;;;2612.20753;;;last_week;;;none;;;2026-12-13
 associativity, distributivity, and analytic complexity;;;v. k. beloshapka;;;2612.20203;;;last_week;;;none;;;2026-12-12
 torsion points of spectral curves, marked two-valued groups and elliptic r-matrices;;;victor m. buchstaber;;;2612.13638;;;last_month;;;none;;;2026-12-08
 the size of the isogeny class of an ordinary drinfeld module over a finite field;;;jeff achter, amie lightfoot;;;2612.12215;;;last_month;;;none;;;2026-12-07
-hilbert's tenth problem over totally real number fields;;;ashay burungale, manjul bhargava;;;2612.08971;;;last_month;;;none;;;2026-12-05
+hilbert's tenth problem over number fields;;;ashay burungale, manjul bhargava;;;2612.08971;;;last_month;;;none;;;2026-12-05
 jacobian quotients and eisenstein-type congruences on triangular modular curves;;;devendra tiwari;;;2612.01909;;;last_month;;;none;;;2026-12-01
 connected components of the rational richelot isogeny graph of superspecial abelian surfaces over a prime field;;;hung dang;;;2612.01492;;;last_month;;;none;;;2026-12-01
 unobstructed deformation rings, residual ramification, and modular degrees in the level aspect;;;bartu bingol;;;2611.41465;;;last_month;;;none;;;2026-11-30
@@ -96,5 +98,3 @@ frobenius--tschirnhausen ampleness;;;raymond cheng, emre alp özavcı;;;2608.113
 richardson volume models for skew schur and skew schur p/q-functions;;;khai-hoan nguyen-dang, with an appendix by zhenpeng wang;;;2608.10516;;;last_year;;;none;;;2026-08-11
 exact sequences of fundamental group schemes for g-torsors;;;lingguang li, hao wang;;;2608.09757;;;last_year;;;none;;;2026-08-10
 peels of equilateral triangulated surfaces;;;alberto verjovsky;;;2609.26196;;;last_year;;;none;;;2026-08-10
-pokex: performance analysis of poke-key exchange and sidh-variants;;;hyeonhak kim, suhri kim;;;2608.06826;;;last_year;;;none;;;2026-08-07
-isogeny graphs of elliptic curves in characteristic zero;;;alexander j. barrios, enrique gonzález-jiménez, ivan novak;;;2608.02494;;;last_year;;;none;;;2026-08-03
