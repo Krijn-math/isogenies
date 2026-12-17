@@ -1,13 +1,14 @@
+unconditional supersingular endomorphism search with explicit polylogarithmic overhead;;;zexuan qian;;;2026/3298;;;last_week;;;none;;;2026-12-17
 mike for beginners;;;michael meyer, krĳn reĳnders;;;2026/2967;;;last_week;;;none;;;2026-12-15
 improving the efficiency of 4-dimensional sqisign;;;dustin ray, paulo l. barreto;;;2026/2906;;;last_week;;;none;;;2026-12-15
 a note on the security proof of sqisign;;;maher mamah, david jao;;;2026/1775;;;last_week;;;none;;;2026-12-14
+a key-recovery attack on hgidh via the public adjoint kernel;;;hiro nakanishi;;;2026/3354;;;last_week;;;none;;;2026-12-13
 gordias: a verifiable delay function from richelot isogeny chains;;;aritra das, debayan gupta, arup mondal, mihir more;;;2026/3346;;;last_week;;;none;;;2026-12-13
 fastpoké-4d: efficient and secure public-key encryption via four-dimensional isogenies;;;jianming lin, kaizhan lin, saiyu wang, chang-an zhao, yuhao zheng;;;2026/3344;;;last_week;;;none;;;2026-12-13
 four dimensions strike back: fast isogeny computation via special automorphisms;;;jianming lin, chang-an zhao, yuhao zheng;;;2026/2983;;;last_week;;;none;;;2026-12-13
-unconditional supersingular endomorphism search with explicit polylogarithmic overhead;;;zexuan qian;;;2026/3298;;;last_week;;;none;;;2026-12-10
-sqisigntriangle: isogeny-based signatures via modular degree challenges;;;bin wang, wei yu, tingyu xing, wenbiao chen, kaizhan lin, yi-fu lai, jiaxuan qu, xiuyu qiu, song tian, kunpeng wang;;;2026/3293;;;last_week;;;none;;;2026-12-10
-concretely accelerating the claw-search attack on the endomorphism ring problem;;;maher mamah, david jao;;;2026/3138;;;last_week;;;none;;;2026-12-10
-refined complexity of supersingular isogeny path finding via smooth cyclic isogenies;;;zexuan qian;;;2026/3122;;;last_week;;;none;;;2026-12-10
+sqisigntriangle: isogeny-based signatures via modular degree challenges;;;bin wang, wei yu, tingyu xing, wenbiao chen, kaizhan lin, yi-fu lai, jiaxuan qu, xiuyu qiu, song tian, kunpeng wang;;;2026/3293;;;last_month;;;none;;;2026-12-10
+concretely accelerating the claw-search attack on the endomorphism ring problem;;;maher mamah, david jao;;;2026/3138;;;last_month;;;none;;;2026-12-10
+refined complexity of supersingular isogeny path finding via smooth cyclic isogenies;;;zexuan qian;;;2026/3122;;;last_month;;;none;;;2026-12-10
 hypersolver: asymptotically and concretely accelerating the delfs–galbraith attack using isogeny ladders;;;lorenz panny, ryan rueger, alessandro sferlazza, aleksei udovenko;;;2026/1823;;;last_month;;;none;;;2026-12-08
 eℓℓpoly: on ℓ−polynomials for isogeny-based cryptography and zk-snarks;;;mohamadou sall, m. anwar hasan;;;2026/3241;;;last_month;;;none;;;2026-12-07
 space-efficient quantum algorithm for the csidh group action;;;xiuyu qiu, wei yu, kunpeng wang, jinkun xu, kaixian tang;;;2026/3238;;;last_month;;;none;;;2026-12-07
@@ -97,4 +98,3 @@ isogeny-based signatures with randomizable keys;;;andrea basso, giacomo borin, m
 δ-sqisign: a new isogeny-based signature scheme using degree challenges;;;kohei nakagawa, ryo yoshizumi;;;2026/1166;;;last_year;;;none;;;2026-06-04
 a computational framework for principally polarized abelian varieties and applications;;;maria corte-real santos, etienne piasecki, benjamin wesolowski;;;2026/1142;;;last_year;;;none;;;2026-06-02
 toward zksnark-assisted isogeny-based cryptography;;;yi-fu lai, luciano maino;;;2026/1096;;;last_year;;;none;;;2026-05-29
-wombat: post-quantum blind signature from standard group action assumptions and more;;;lucjan hanzlik, yi-fu lai, eugenio paracucchi, edoardo persichetti;;;2026/928;;;last_year;;;none;;;2026-05-11
