@@ -1,3 +1,5 @@
+belyi maps with bounded ramification and universal curves;;;federico buonerba;;;2612.27302;;;last_week;;;none;;;2026-12-16
+elliptic loci and global variants of seiberg-witten theories at higher-ranks;;;baptiste filoche, kimyeong lee, marwan najjar, xiaoyue sun;;;2612.27259;;;last_week;;;none;;;2026-12-16
 gelfand hecke algebras: rigidity, classification and generalized satake isomorphism;;;zhiyu zhang;;;2612.25018;;;last_week;;;none;;;2026-12-15
 prescribing the parity of partition numbers;;;ken ono;;;2612.23506;;;last_week;;;none;;;2026-12-15
 avxmike: accelerating mike with avx-512 on x86 processors;;;yunqi wen, zhi hu, xuzhe liu;;;2612.21485;;;last_week;;;none;;;2026-12-14
@@ -21,7 +23,7 @@ hypergeometric abelian surfaces and triangle-group levels;;;devendra tiwari;;;26
 rank-two twists of the fermat cubic with 3-primary tate--shafarevich group (ℤ/3ℤ)²ᵐ;;;hongfeng wu, li zhu;;;2611.29541;;;last_month;;;none;;;2026-11-22
 incidence correspondences and chow motives in the symplectic (z/2z)4-k3 locus;;;sixuan gu;;;2611.27800;;;last_month;;;none;;;2026-11-20
 splitting types of richelot isogenies over finite fields and a newform of weight four;;;hung dang;;;2611.27775;;;last_month;;;none;;;2026-11-20
-superspecial curves of genus two over prime fields: frobenius types and rational (2,2)-kernels;;;hung dang;;;2611.23694;;;last_month;;;none;;;2026-11-18
+superspecial curves of genus two over prime fields: frobenius types and rational (2,2)-kernels;;;hung dang;;;2611.23694;;;last_year;;;none;;;2026-11-18
 5d ℤₙ s-folds, quotient curves, and isogenies;;;sung-soo kim, song liu, mudassar sabir, futoshi yagi;;;2611.22811;;;last_year;;;none;;;2026-11-17
 the structure of varieties with nef anticanonical divisor in positive characteristic;;;jiarong fan, lei zhang;;;2611.19691;;;last_year;;;none;;;2026-11-15
 an explicit version of serre's open image theorem for galois number fields;;;clifford j rodrigues, debargha banerjee, krishna kishore, sunil kumar mallick;;;2611.19556;;;last_year;;;none;;;2026-11-14
@@ -96,5 +98,3 @@ the richelot isogeny graph and paramodular forms of weight 3: atkin-lehner signs
 exposing simd parallelism in sqisign: an avx-512 implementation;;;weize wang, chutong wang, yu wu, qifan xue, jieyu zheng, yunlei zhao;;;2608.13948;;;last_year;;;none;;;2026-08-14
 intensional semantics for comparison problems in arithmetic geometry;;;r. laniewski;;;2608.13609;;;last_year;;;none;;;2026-08-12
 frobenius--tschirnhausen ampleness;;;raymond cheng, emre alp özavcı;;;2608.11304;;;last_year;;;none;;;2026-08-11
-richardson volume models for skew schur and skew schur p/q-functions;;;khai-hoan nguyen-dang, with an appendix by zhenpeng wang;;;2608.10516;;;last_year;;;none;;;2026-08-11
-exact sequences of fundamental group schemes for g-torsors;;;lingguang li, hao wang;;;2608.09757;;;last_year;;;none;;;2026-08-10
