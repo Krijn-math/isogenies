@@ -3,7 +3,7 @@ elliptic loci and global variants of seiberg-witten theories at higher-ranks;;;b
 gelfand hecke algebras: rigidity, classification and generalized satake isomorphism;;;zhiyu zhang;;;2612.25018;;;last_week;;;none;;;2026-12-15
 prescribing the parity of partition numbers;;;ken ono;;;2612.23506;;;last_week;;;none;;;2026-12-15
 avxmike: accelerating mike with avx-512 on x86 processors;;;yunqi wen, zhi hu, xuzhe liu;;;2612.21485;;;last_week;;;none;;;2026-12-14
-characters of prime order with isomorphic inductions;;;yuta katayama, sho yoshikawa;;;2612.20753;;;last_week;;;none;;;2026-12-13
+characters of prime order with isomorphic inductions;;;yuta katayama, sho yoshikawa;;;2612.20753;;;last_month;;;none;;;2026-12-13
 associativity, distributivity, and analytic complexity;;;v. k. beloshapka;;;2612.20203;;;last_month;;;none;;;2026-12-12
 torsion points of spectral curves, marked two-valued groups and elliptic r-matrices;;;victor m. buchstaber;;;2612.13638;;;last_month;;;none;;;2026-12-08
 the size of the isogeny class of an ordinary drinfeld module over a finite field;;;jeff achter, amie lightfoot;;;2612.12215;;;last_month;;;none;;;2026-12-07
@@ -21,8 +21,8 @@ modularity of heegner cycles and arithmetic inner products on kuga-sato varietie
 hypergeometric abelian surfaces and triangle-group levels;;;devendra tiwari;;;2611.30864;;;last_month;;;none;;;2026-11-23
 ℂ(t) has the strict order property;;;spencer dembner, cole franklin;;;2611.30227;;;last_month;;;none;;;2026-11-23
 rank-two twists of the fermat cubic with 3-primary tate--shafarevich group (ℤ/3ℤ)²ᵐ;;;hongfeng wu, li zhu;;;2611.29541;;;last_month;;;none;;;2026-11-22
-incidence correspondences and chow motives in the symplectic (z/2z)4-k3 locus;;;sixuan gu;;;2611.27800;;;last_month;;;none;;;2026-11-20
-splitting types of richelot isogenies over finite fields and a newform of weight four;;;hung dang;;;2611.27775;;;last_month;;;none;;;2026-11-20
+incidence correspondences and chow motives in the symplectic (z/2z)4-k3 locus;;;sixuan gu;;;2611.27800;;;last_year;;;none;;;2026-11-20
+splitting types of richelot isogenies over finite fields and a newform of weight four;;;hung dang;;;2611.27775;;;last_year;;;none;;;2026-11-20
 superspecial curves of genus two over prime fields: frobenius types and rational (2,2)-kernels;;;hung dang;;;2611.23694;;;last_year;;;none;;;2026-11-18
 5d ℤₙ s-folds, quotient curves, and isogenies;;;sung-soo kim, song liu, mudassar sabir, futoshi yagi;;;2611.22811;;;last_year;;;none;;;2026-11-17
 the structure of varieties with nef anticanonical divisor in positive characteristic;;;jiarong fan, lei zhang;;;2611.19691;;;last_year;;;none;;;2026-11-15
