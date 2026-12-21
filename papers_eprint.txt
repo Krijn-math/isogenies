@@ -1,8 +1,10 @@
+isogeny-based signatures with randomizable keys;;;andrea basso, giacomo borin, maria corte-real santos, riccardo invernizzi, luciano maino, robi pedersen, michel seck;;;2026/1169;;;last_week;;;none;;;2026-12-21
 a certified isogeny-step budget and reversible resource estimates for csidh-512;;;yan huang, yongjie li, xiuyu qiu, zijian zhou, fangguo zhang, chao chen, wei yu;;;2026/1707;;;last_week;;;none;;;2026-12-20
 unconditional supersingular endomorphism search with explicit polylogarithmic overhead;;;zexuan qian;;;2026/3298;;;last_week;;;none;;;2026-12-17
+elliptic curves in level-4 mumford form and isogeny formulas;;;thomas decru, sabrina kunzweiler, dania lazzarini, luciano maino;;;2026/3393;;;last_week;;;none;;;2026-12-15
 mike for beginners;;;michael meyer, krĳn reĳnders;;;2026/2967;;;last_week;;;none;;;2026-12-15
 improving the efficiency of 4-dimensional sqisign;;;dustin ray, paulo l. barreto;;;2026/2906;;;last_week;;;none;;;2026-12-15
-a note on the security proof of sqisign;;;maher mamah, david jao;;;2026/1775;;;last_week;;;none;;;2026-12-14
+a note on the security proof of sqisign;;;maher mamah, david jao;;;2026/1775;;;last_month;;;none;;;2026-12-14
 a key-recovery attack on hgidh via the public adjoint kernel;;;hiro nakanishi;;;2026/3354;;;last_month;;;none;;;2026-12-13
 gordias: a verifiable delay function from richelot isogeny chains;;;aritra das, debayan gupta, arup mondal, mihir more;;;2026/3346;;;last_month;;;none;;;2026-12-13
 fastpoké-4d: efficient and secure public-key encryption via four-dimensional isogenies;;;jianming lin, kaizhan lin, saiyu wang, chang-an zhao, yuhao zheng;;;2026/3344;;;last_month;;;none;;;2026-12-13
@@ -62,7 +64,6 @@ supersingularity and superspeciality verification of abelian surfaces;;;maria co
 adaptive attacks on festa variants with masked-degree isogenies;;;tomoki moriya;;;2026/1240;;;last_year;;;none;;;2026-09-29
 tpoké: threshold public-key encryption from poké via isogeny sharing;;;toshiki takatera, hiroshi onuki, tsuyoshi takagi;;;2026/2243;;;last_year;;;none;;;2026-09-28
 quantum security analysis of unrestricted isogeny-based group actions;;;xavier bonnetain, max duparc, dania lazzarini, luciano maino, chloe martindale, christophe petit, sina schaeffler, andré schrottenloher, alessandro sferlazza;;;2026/2215;;;last_year;;;none;;;2026-09-28
-spritz: a short prism-based threshold signature via zero-knowledge proof;;;hyeonhak kim, won kim, changmin lee;;;2026/945;;;last_year;;;none;;;2026-09-28
 dimension-4 sqisign at round-3 parameters: sizes and costs of the compact format;;;dustin ray;;;2026/2221;;;last_year;;;none;;;2026-09-26
 on the multi-user security of csi-fish with tight reductions;;;seunghoon lee, maher mamah, bruno sterner;;;2026/2216;;;last_year;;;none;;;2026-09-25
 new algorithms for quaternion ideals in sqisign;;;antonin leroux, sina schaeffler;;;2026/2153;;;last_year;;;none;;;2026-09-22
@@ -94,7 +95,6 @@ elliptic extraction and pushable hints for higher-dimensional sqisign;;;anis bka
 decomposition of compressions on elliptic curves and point recovery;;;robert dryło;;;2026/1299;;;last_year;;;none;;;2026-06-22
 barriers for transparent algebraic generation of hard supersingular curves;;;anis bkakria;;;2026/1278;;;last_year;;;none;;;2026-06-17
 a post-quantum commitment scheme from richelot isogeny walks on superspecial genus-2 jacobians;;;nouhou abdou idris, mustapha hedabou;;;2026/1199;;;last_year;;;none;;;2026-06-08
-isogeny-based signatures with randomizable keys;;;andrea basso, giacomo borin, maria corte-real santos, pierrick dartois, riccardo invernizzi, luciano maino, robi pedersen, michel seck;;;2026/1169;;;last_year;;;none;;;2026-06-04
 δ-sqisign: a new isogeny-based signature scheme using degree challenges;;;kohei nakagawa, ryo yoshizumi;;;2026/1166;;;last_year;;;none;;;2026-06-04
 a computational framework for principally polarized abelian varieties and applications;;;maria corte-real santos, etienne piasecki, benjamin wesolowski;;;2026/1142;;;last_year;;;none;;;2026-06-02
 toward zksnark-assisted isogeny-based cryptography;;;yi-fu lai, luciano maino;;;2026/1096;;;last_year;;;none;;;2026-05-29
