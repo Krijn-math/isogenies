@@ -2,7 +2,7 @@ belyi maps with bounded ramification and universal curves;;;federico buonerba;;;
 elliptic loci and global variants of seiberg-witten theories at higher-ranks;;;baptiste filoche, kimyeong lee, marwan najjar, xiaoyue sun;;;2612.27259;;;last_week;;;none;;;2026-12-16
 gelfand hecke algebras: rigidity, classification and generalized satake isomorphism;;;zhiyu zhang;;;2612.25018;;;last_week;;;none;;;2026-12-15
 prescribing the parity of partition numbers;;;ken ono;;;2612.23506;;;last_week;;;none;;;2026-12-15
-avxmike: accelerating mike with avx-512 on x86 processors;;;yunqi wen, zhi hu, xuzhe liu;;;2612.21485;;;last_week;;;none;;;2026-12-14
+avxmike: accelerating mike with avx-512 on x86 processors;;;yunqi wen, zhi hu, xuzhe liu;;;2612.21485;;;last_month;;;none;;;2026-12-14
 characters of prime order with isomorphic inductions;;;yuta katayama, sho yoshikawa;;;2612.20753;;;last_month;;;none;;;2026-12-13
 associativity, distributivity, and analytic complexity;;;v. k. beloshapka;;;2612.20203;;;last_month;;;none;;;2026-12-12
 torsion points of spectral curves, marked two-valued groups and elliptic r-matrices;;;victor m. buchstaber;;;2612.13638;;;last_month;;;none;;;2026-12-08
