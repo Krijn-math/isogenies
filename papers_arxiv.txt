@@ -1,14 +1,18 @@
+total action integral, landen isogeny and the widom corner for a family of elliptic painlevé vi solutions;;;ivan dornic;;;2612.35359;;;last_week;;;none;;;2026-12-21
+mirror geometry and limit shapes: periods, crystals and quivers;;;ali zahabi;;;2612.33633;;;last_week;;;none;;;2026-12-20
+on computing endomorphisms of elliptic curves given as dessins d'enfants;;;salim alloun;;;2612.33136;;;last_week;;;none;;;2026-12-20
+the siegel parahoric isogeny graph of principally polarized superspecial abelian varieties;;;lam l. pham;;;2612.32373;;;last_week;;;none;;;2026-12-19
+compact assumption-robust post-quantum signatures;;;anis bkakria;;;2612.32281;;;last_week;;;none;;;2026-12-19
 belyi maps with bounded ramification and universal curves;;;federico buonerba;;;2612.27302;;;last_week;;;none;;;2026-12-16
 elliptic loci and global variants of seiberg-witten theories at higher-ranks;;;baptiste filoche, kimyeong lee, marwan najjar, xiaoyue sun;;;2612.27259;;;last_week;;;none;;;2026-12-16
-gelfand hecke algebras: rigidity, classification and generalized satake isomorphism;;;zhiyu zhang;;;2612.25018;;;last_week;;;none;;;2026-12-15
-prescribing the parity of partition numbers;;;ken ono;;;2612.23506;;;last_week;;;none;;;2026-12-15
+gelfand hecke algebras: rigidity, classification and generalized satake isomorphism;;;zhiyu zhang;;;2612.25018;;;last_month;;;none;;;2026-12-15
+prescribing the parity of partition numbers;;;ken ono;;;2612.23506;;;last_month;;;none;;;2026-12-15
 avxmike: accelerating mike with avx-512 on x86 processors;;;yunqi wen, zhi hu, xuzhe liu;;;2612.21485;;;last_month;;;none;;;2026-12-14
 characters of prime order with isomorphic inductions;;;yuta katayama, sho yoshikawa;;;2612.20753;;;last_month;;;none;;;2026-12-13
 associativity, distributivity, and analytic complexity;;;v. k. beloshapka;;;2612.20203;;;last_month;;;none;;;2026-12-12
 torsion points of spectral curves, marked two-valued groups and elliptic r-matrices;;;victor m. buchstaber;;;2612.13638;;;last_month;;;none;;;2026-12-08
 the size of the isogeny class of an ordinary drinfeld module over a finite field;;;jeff achter, amie lightfoot;;;2612.12215;;;last_month;;;none;;;2026-12-07
 hilbert's tenth problem over number fields;;;ashay burungale, manjul bhargava;;;2612.08971;;;last_month;;;none;;;2026-12-05
-jacobian quotients and eisenstein-type congruences on triangular modular curves;;;devendra tiwari;;;2612.01909;;;last_month;;;none;;;2026-12-01
 connected components of the rational richelot isogeny graph of superspecial abelian surfaces over a prime field;;;hung dang;;;2612.01492;;;last_month;;;none;;;2026-12-01
 unobstructed deformation rings, residual ramification, and modular degrees in the level aspect;;;bartu bingol;;;2611.41465;;;last_month;;;none;;;2026-11-30
 the zilber-pink conjecture for curves in y(1)³;;;georgios papas;;;2611.39180;;;last_month;;;none;;;2026-11-29
@@ -20,7 +24,7 @@ matrix criteria for mordell--weil ranks of quartic twists of y²=x³+x with root
 modularity of heegner cycles and arithmetic inner products on kuga-sato varieties;;;tuoping du;;;2611.31153;;;last_month;;;none;;;2026-11-23
 hypergeometric abelian surfaces and triangle-group levels;;;devendra tiwari;;;2611.30864;;;last_month;;;none;;;2026-11-23
 ℂ(t) has the strict order property;;;spencer dembner, cole franklin;;;2611.30227;;;last_month;;;none;;;2026-11-23
-rank-two twists of the fermat cubic with 3-primary tate--shafarevich group (ℤ/3ℤ)²ᵐ;;;hongfeng wu, li zhu;;;2611.29541;;;last_month;;;none;;;2026-11-22
+rank-two twists of the fermat cubic with 3-primary tate--shafarevich group (ℤ/3ℤ)²ᵐ;;;hongfeng wu, li zhu;;;2611.29541;;;last_year;;;none;;;2026-11-22
 incidence correspondences and chow motives in the symplectic (z/2z)4-k3 locus;;;sixuan gu;;;2611.27800;;;last_year;;;none;;;2026-11-20
 splitting types of richelot isogenies over finite fields and a newform of weight four;;;hung dang;;;2611.27775;;;last_year;;;none;;;2026-11-20
 superspecial curves of genus two over prime fields: frobenius types and rational (2,2)-kernels;;;hung dang;;;2611.23694;;;last_year;;;none;;;2026-11-18
@@ -94,7 +98,3 @@ mcsi: a masked commutative supersingular isogeny key exchange with blinded ephem
 type of homomorphisms of complex tori;;;juliana coelho;;;2608.28655;;;last_year;;;none;;;2026-08-20
 ribet points, geometric divisibility sequence and order of reductions on semiabelian varieties;;;khai-hoan nguyen-dang;;;2608.19742;;;last_year;;;none;;;2026-08-20
 twisted deligne modules and abelian varieties over finite fields;;;sergey rybakov;;;2608.16668;;;last_year;;;none;;;2026-08-17
-the richelot isogeny graph and paramodular forms of weight 3: atkin-lehner signs and certified spectra;;;hung t. dang;;;2608.14145;;;last_year;;;none;;;2026-08-14
-exposing simd parallelism in sqisign: an avx-512 implementation;;;weize wang, chutong wang, yu wu, qifan xue, jieyu zheng, yunlei zhao;;;2608.13948;;;last_year;;;none;;;2026-08-14
-intensional semantics for comparison problems in arithmetic geometry;;;r. laniewski;;;2608.13609;;;last_year;;;none;;;2026-08-12
-frobenius--tschirnhausen ampleness;;;raymond cheng, emre alp özavcı;;;2608.11304;;;last_year;;;none;;;2026-08-11
