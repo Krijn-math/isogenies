@@ -5,7 +5,7 @@ when delsarte meets regev: a quantum algorithm for sampling dual points from hom
 total action integral, landen isogeny and the widom corner for a family of elliptic painlevé vi solutions;;;ivan dornic;;;2612.35359;;;last_week;;;none;;;2026-12-21
 mirror geometry and limit shapes: periods, crystals and quivers;;;ali zahabi;;;2612.33633;;;last_week;;;none;;;2026-12-20
 on computing endomorphisms of elliptic curves given as dessins d'enfants;;;salim alloun;;;2612.33136;;;last_week;;;none;;;2026-12-20
-the siegel parahoric isogeny graph of principally polarized superspecial abelian varieties;;;lam l. pham;;;2612.32373;;;last_week;;;none;;;2026-12-19
+the siegel parahoric isogeny graph of principally polarized superspecial abelian varieties;;;lam l. pham;;;2612.32373;;;last_month;;;none;;;2026-12-19
 belyi maps with bounded ramification and universal curves;;;federico buonerba;;;2612.27302;;;last_month;;;none;;;2026-12-16
 elliptic loci and global variants of seiberg-witten theories at higher-ranks;;;baptiste filoche, kimyeong lee, marwan najjar, xiaoyue sun;;;2612.27259;;;last_month;;;none;;;2026-12-16
 gelfand hecke algebras: rigidity, classification and generalized satake isomorphism;;;zhiyu zhang;;;2612.25018;;;last_month;;;none;;;2026-12-15
@@ -20,8 +20,8 @@ connected components of the rational richelot isogeny graph of superspecial abel
 unobstructed deformation rings, residual ramification, and modular degrees in the level aspect;;;bartu bingol;;;2611.41465;;;last_month;;;none;;;2026-11-30
 the zilber-pink conjecture for curves in y(1)³;;;georgios papas;;;2611.39180;;;last_month;;;none;;;2026-11-29
 divisibility of the coefficients of drinfeld modular polynomials;;;florian breuer, fabien pazuki;;;2611.37048;;;last_month;;;none;;;2026-11-27
-unexpected isogenies and isomorphisms between quotients of modular and shimura curves;;;nikola adžaga, oana pădurariu, frederick saia;;;2611.36132;;;last_month;;;none;;;2026-11-26
-a recurrence characterization of supersingular legendre curves and a product-trace identity for 2-isogeny cycles;;;juan jesús león, vicente muñoz;;;2611.36130;;;last_month;;;none;;;2026-11-26
+unexpected isogenies and isomorphisms between quotients of modular and shimura curves;;;nikola adžaga, oana pădurariu, frederick saia;;;2611.36132;;;last_year;;;none;;;2026-11-26
+a recurrence characterization of supersingular legendre curves and a product-trace identity for 2-isogeny cycles;;;juan jesús león, vicente muñoz;;;2611.36130;;;last_year;;;none;;;2026-11-26
 simple ordinary geometrically split abelian varieties over finite fields;;;s. a. novoselov;;;2611.33638;;;last_year;;;none;;;2026-11-25
 matrix criteria for mordell--weil ranks of quartic twists of y²=x³+x with root number −1;;;debajyoti de;;;2611.31473;;;last_year;;;none;;;2026-11-23
 modularity of heegner cycles and arithmetic inner products on kuga-sato varieties;;;tuoping du;;;2611.31153;;;last_year;;;none;;;2026-11-23
