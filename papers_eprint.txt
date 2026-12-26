@@ -1,3 +1,6 @@
+fastpoké-4d: efficient and secure public-key encryption via four-dimensional isogenies;;;jianming lin, kaizhan lin, saiyu wang, chang-an zhao, yuhao zheng;;;2026/3344;;;last_week;;;none;;;2026-12-25
+a qrom security proof of (a variant of) sqisign;;;marius a. aardal, andrea basso, luca de feo, aparna gupte, sikhar patranabis;;;2026/3614;;;last_week;;;none;;;2026-12-24
+compact sqisign verification for post-quantum firmware updates on arm cortex-m33 and cortex-m4 microcontrollers;;;nikita kuropatkin, milos drutarovsky;;;2026/3610;;;last_week;;;none;;;2026-12-24
 attaching edges in the supersingular isogeny spine;;;adam shokokani;;;2026/3574;;;last_week;;;none;;;2026-12-23
 qlapoty: improved analysis and efficiency for quaternionic ideal to isogeny transformation;;;max duparc, antonin leroux, sina schaeffler;;;2026/1700;;;last_week;;;none;;;2026-12-22
 when delsarte meets regev: a quantum algorithm for sampling dual points from homogeneous spaces;;;thomas debris-alazard, maxence jauberty;;;2026/3518;;;last_week;;;none;;;2026-12-21
@@ -6,7 +9,7 @@ the siegel parahoric isogeny graph of principally polarized superspecial abelian
 isogeny-based signatures with randomizable keys;;;andrea basso, giacomo borin, maria corte-real santos, riccardo invernizzi, luciano maino, robi pedersen, michel seck;;;2026/1169;;;last_week;;;none;;;2026-12-21
 small cove, steady tide: ctidh on 32-bit risc-v microcontrollers;;;gustavo banegas;;;2026/3491;;;last_week;;;none;;;2026-12-20
 a certified isogeny-step budget and reversible resource estimates for csidh-512;;;yan huang, yongjie li, xiuyu qiu, zijian zhou, fangguo zhang, chao chen, wei yu;;;2026/1707;;;last_week;;;none;;;2026-12-20
-cobalion-rs: code-based linkably-optional ring signatures;;;tran ngo, edoardo persichetti, freeman slaughter;;;2026/3482;;;last_week;;;none;;;2026-12-19
+cobalion-rs: code-based linkably-optional ring signatures;;;tran ngo, edoardo persichetti, freeman slaughter;;;2026/3482;;;last_month;;;none;;;2026-12-19
 kloosterman sum sieving for weak curves in isogeny classes over fields of characteristics 2 and 3;;;laurian g. azebaze;;;2026/3462;;;last_month;;;none;;;2026-12-18
 unconditional supersingular endomorphism search with explicit polylogarithmic overhead;;;zexuan qian;;;2026/3298;;;last_month;;;none;;;2026-12-17
 elliptic curves in level-4 mumford form and isogeny formulas;;;thomas decru, sabrina kunzweiler, dania lazzarini, luciano maino;;;2026/3393;;;last_month;;;none;;;2026-12-15
@@ -15,7 +18,6 @@ improving the efficiency of 4-dimensional sqisign;;;dustin ray, paulo l. barreto
 a note on the security proof of sqisign;;;maher mamah, david jao;;;2026/1775;;;last_month;;;none;;;2026-12-14
 a key-recovery attack on hgidh via the public adjoint kernel;;;hiro nakanishi;;;2026/3354;;;last_month;;;none;;;2026-12-13
 gordias: a verifiable delay function from richelot isogeny chains;;;aritra das, debayan gupta, arup mondal, mihir more;;;2026/3346;;;last_month;;;none;;;2026-12-13
-fastpoké-4d: efficient and secure public-key encryption via four-dimensional isogenies;;;jianming lin, kaizhan lin, saiyu wang, chang-an zhao, yuhao zheng;;;2026/3344;;;last_month;;;none;;;2026-12-13
 four dimensions strike back: fast isogeny computation via special automorphisms;;;jianming lin, chang-an zhao, yuhao zheng;;;2026/2983;;;last_month;;;none;;;2026-12-13
 sqisigntriangle: isogeny-based signatures via modular degree challenges;;;bin wang, wei yu, tingyu xing, wenbiao chen, kaizhan lin, yi-fu lai, jiaxuan qu, xiuyu qiu, song tian, kunpeng wang;;;2026/3293;;;last_month;;;none;;;2026-12-10
 concretely accelerating the claw-search attack on the endomorphism ring problem;;;maher mamah, david jao;;;2026/3138;;;last_month;;;none;;;2026-12-10
@@ -76,7 +78,6 @@ filtered supersingular isogeny counts and exact-coset response existence;;;ti-ho
 δ-klpt⁺: improved norm bounds for the quaternion isogeny path problem and an application to ring signatures;;;kohei nakagawa, hiroshi onuki;;;2026/2108;;;last_year;;;none;;;2026-09-19
 detecting split surfaces, rm surfaces, and minimum walks on isogeny graphs;;;eda kırımlı, gaurish korpal;;;2026/2088;;;last_year;;;none;;;2026-09-18
 tighter and friendlier integer bounds for quaternion algorithms - application to sqisign;;;maciej czuprynko, anisha mukherjee, sujoy sinha roy;;;2026/2049;;;last_year;;;none;;;2026-09-15
-a simple and unified approach for proving knowledge of isogenies between abelian varieties;;;jonathan komada eriksen, riccardo invernizzi, jannik spiessens, frederik vercauteren;;;2026/1157;;;last_year;;;none;;;2026-09-13
 design and analysis of isogeny-based strong designated verifier signature;;;abhinav sharma, vikas srivastava;;;2026/1966;;;last_year;;;none;;;2026-09-10
 oaep† transform in the post-quantum world;;;you lyu, shengli liu, shuai han, bohang chen;;;2026/1951;;;last_year;;;none;;;2026-09-09
 fault injection attacks on torsion masking;;;valerie gilchrist, yi-fu lai, michael meyer;;;2026/1944;;;last_year;;;none;;;2026-09-09
@@ -97,4 +98,3 @@ elliptic extraction and pushable hints for higher-dimensional sqisign;;;anis bka
 decomposition of compressions on elliptic curves and point recovery;;;robert dryło;;;2026/1299;;;last_year;;;none;;;2026-06-22
 barriers for transparent algebraic generation of hard supersingular curves;;;anis bkakria;;;2026/1278;;;last_year;;;none;;;2026-06-17
 a post-quantum commitment scheme from richelot isogeny walks on superspecial genus-2 jacobians;;;nouhou abdou idris, mustapha hedabou;;;2026/1199;;;last_year;;;none;;;2026-06-08
-δ-sqisign: a new isogeny-based signature scheme using degree challenges;;;kohei nakagawa, ryo yoshizumi;;;2026/1166;;;last_year;;;none;;;2026-06-04
