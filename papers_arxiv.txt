@@ -1,8 +1,8 @@
 genus-3 curves with isotrivial prym varieties;;;adrian clingher, adam logan, andreas malmendier, flora poon;;;2612.37072;;;last_week;;;none;;;2026-12-22
 dihedral galois j-maps and geometric mordell-weil rank 64;;;jun-yong park;;;2612.36660;;;last_week;;;none;;;2026-12-22
 the distribution of supersingular isogeny classes of abelian varieties over finite fields;;;vijaykumar singh;;;2612.36414;;;last_week;;;none;;;2026-12-22
-when delsarte meets regev: a quantum algorithm for sampling dual points from homogeneous spaces;;;thomas debris-alazard, maxence jauberty;;;2612.35946;;;last_week;;;none;;;2026-12-21
-total action integral, landen isogeny and the widom corner for a family of elliptic painlevé vi solutions;;;ivan dornic;;;2612.35359;;;last_week;;;none;;;2026-12-21
+when delsarte meets regev: a quantum algorithm for sampling dual points from homogeneous spaces;;;thomas debris-alazard, maxence jauberty;;;2612.35946;;;last_month;;;none;;;2026-12-21
+total action integral, landen isogeny and the widom corner for a family of elliptic painlevé vi solutions;;;ivan dornic;;;2612.35359;;;last_month;;;none;;;2026-12-21
 mirror geometry and limit shapes: periods, crystals and quivers;;;ali zahabi;;;2612.33633;;;last_month;;;none;;;2026-12-20
 on computing endomorphisms of elliptic curves given as dessins d'enfants;;;salim alloun;;;2612.33136;;;last_month;;;none;;;2026-12-20
 the siegel parahoric isogeny graph of principally polarized superspecial abelian varieties;;;lam l. pham;;;2612.32373;;;last_month;;;none;;;2026-12-19
