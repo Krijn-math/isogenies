@@ -3,7 +3,7 @@ fastpoké-4d: efficient and secure public-key encryption via four-dimensional is
 a qrom security proof of (a variant of) sqisign;;;marius a. aardal, andrea basso, luca de feo, aparna gupte, sikhar patranabis;;;2026/3614;;;last_week;;;none;;;2026-12-24
 compact sqisign verification for post-quantum firmware updates on arm cortex-m33 and cortex-m4 microcontrollers;;;nikita kuropatkin, milos drutarovsky;;;2026/3610;;;last_week;;;none;;;2026-12-24
 attaching edges in the supersingular isogeny spine;;;adam shokokani;;;2026/3574;;;last_week;;;none;;;2026-12-23
-qlapoty: improved analysis and efficiency for quaternionic ideal to isogeny transformation;;;max duparc, antonin leroux, sina schaeffler;;;2026/1700;;;last_week;;;none;;;2026-12-22
+qlapoty: improved analysis and efficiency for quaternionic ideal to isogeny transformation;;;max duparc, antonin leroux, sina schaeffler;;;2026/1700;;;last_month;;;none;;;2026-12-22
 when delsarte meets regev: a quantum algorithm for sampling dual points from homogeneous spaces;;;thomas debris-alazard, maxence jauberty;;;2026/3518;;;last_month;;;none;;;2026-12-21
 signet: signed, sealed, detached — a signcryption suite from isogenies;;;paulo l. barreto, dustin ray;;;2026/3500;;;last_month;;;none;;;2026-12-21
 the siegel parahoric isogeny graph of principally polarized superspecial abelian varieties;;;lam l. pham;;;2026/3499;;;last_month;;;none;;;2026-12-21
