@@ -1,6 +1,9 @@
-genus-3 curves with isotrivial prym varieties;;;adrian clingher, adam logan, andreas malmendier, flora poon;;;2612.37072;;;last_week;;;none;;;2026-12-22
-dihedral galois j-maps and geometric mordell-weil rank 64;;;jun-yong park;;;2612.36660;;;last_week;;;none;;;2026-12-22
-the distribution of supersingular isogeny classes of abelian varieties over finite fields;;;vijaykumar singh;;;2612.36414;;;last_week;;;none;;;2026-12-22
+the l-function as a one-way function: arithmetic and quantum approaches;;;eleni agathocleous, doyon kim, tian wang;;;2612.44897;;;last_week;;;none;;;2026-12-28
+two dilogarithm identities and a normal integral bloch basis at discriminant −35;;;vedran menđušić, santiago pineda montoya;;;2612.43435;;;last_week;;;none;;;2026-12-27
+towards a theory of isogeny for arboreal representations;;;wayne peng, thomas j. tucker;;;2612.43359;;;last_week;;;none;;;2026-12-27
+genus-3 curves with isotrivial prym varieties;;;adrian clingher, adam logan, andreas malmendier, flora poon;;;2612.37072;;;last_month;;;none;;;2026-12-22
+dihedral galois j-maps and geometric mordell-weil rank 64;;;jun-yong park;;;2612.36660;;;last_month;;;none;;;2026-12-22
+the distribution of supersingular isogeny classes of abelian varieties over finite fields;;;vijaykumar singh;;;2612.36414;;;last_month;;;none;;;2026-12-22
 when delsarte meets regev: a quantum algorithm for sampling dual points from homogeneous spaces;;;thomas debris-alazard, maxence jauberty;;;2612.35946;;;last_month;;;none;;;2026-12-21
 total action integral, landen isogeny and the widom corner for a family of elliptic painlevé vi solutions;;;ivan dornic;;;2612.35359;;;last_month;;;none;;;2026-12-21
 mirror geometry and limit shapes: periods, crystals and quivers;;;ali zahabi;;;2612.33633;;;last_month;;;none;;;2026-12-20
@@ -18,7 +21,7 @@ the size of the isogeny class of an ordinary drinfeld module over a finite field
 hilbert's tenth problem over number fields;;;ashay burungale, manjul bhargava;;;2612.08971;;;last_month;;;none;;;2026-12-05
 connected components of the rational richelot isogeny graph of superspecial abelian surfaces over a prime field;;;hung dang;;;2612.01492;;;last_month;;;none;;;2026-12-01
 unobstructed deformation rings, residual ramification, and modular degrees in the level aspect;;;bartu bingol;;;2611.41465;;;last_month;;;none;;;2026-11-30
-the zilber-pink conjecture for curves in y(1)³;;;georgios papas;;;2611.39180;;;last_month;;;none;;;2026-11-29
+the zilber-pink conjecture for curves in y(1)³;;;georgios papas;;;2611.39180;;;last_year;;;none;;;2026-11-29
 divisibility of the coefficients of drinfeld modular polynomials;;;florian breuer, fabien pazuki;;;2611.37048;;;last_year;;;none;;;2026-11-27
 unexpected isogenies and isomorphisms between quotients of modular and shimura curves;;;nikola adžaga, oana pădurariu, frederick saia;;;2611.36132;;;last_year;;;none;;;2026-11-26
 a recurrence characterization of supersingular legendre curves and a product-trace identity for 2-isogeny cycles;;;juan jesús león, vicente muñoz;;;2611.36130;;;last_year;;;none;;;2026-11-26
@@ -55,7 +58,6 @@ on the manin constant;;;zhuoni chi, shurui liu, ping nie;;;2610.25672;;;last_yea
 derived equivalences and isogenies of supersingular abelian varieties;;;an jiang, zhiyuan li, ziwei lu;;;2610.24666;;;last_year;;;none;;;2026-10-17
 frey-mazur theorem for semistable elliptic curves over function fields;;;fateme sajadi;;;2610.21529;;;last_year;;;none;;;2026-10-15
 smoothness of shortest isogenies to frobenius conjugates;;;yi ouyang, wei wei, zheng xu;;;2610.21488;;;last_year;;;none;;;2026-10-15
-automorphisms of twisted chevalley groups of type {}²e₆ over local rings;;;elena i. bunina, deep h. makadiya;;;2610.20994;;;last_year;;;none;;;2026-10-14
 integral trace duality and the witt filtration on lubin--tate space;;;andrea taccani;;;2610.18246;;;last_year;;;none;;;2026-10-13
 a uniform bound for the minimal degree of an isogeny between principally polarized superspecial abelian surfaces;;;lam l. pham;;;2610.12080;;;last_year;;;none;;;2026-10-08
 generating sets for maximal orders in rational quaternion algebras;;;kirsten eisenträger, eyal z. goren, annamaria iezzi, harun kir, eda kırımlı, jonathan r. love, william e. mahaney, jennifer park, maria sabitova;;;2610.10139;;;last_year;;;none;;;2026-10-07
@@ -96,5 +98,3 @@ the arithmetic of critical values ii: critical elliptic curves;;;francesco nacca
 on supersingular isogeny graphs of drinfeld modules;;;nikola veselinov;;;2608.29812;;;last_year;;;none;;;2026-08-30
 thresholding post-quantum signatures;;;francesco de sclavis, matteo nardelli, marco pedicini;;;2608.26792;;;last_year;;;none;;;2026-08-27
 rational functions with genus-one galois closure over finite fields: structure, exceptionality, and arithmetic classification;;;xiang fan;;;2608.24744;;;last_year;;;none;;;2026-08-25
-morse topology, zero products, and elliptic prime crossings;;;michel planat;;;2609.27962;;;last_year;;;none;;;2026-08-23
-mcsi: a masked commutative supersingular isogeny key exchange with blinded ephemeral keys;;;furkan cifci, osman emre donder, reyyan cifci;;;2608.22360;;;last_year;;;none;;;2026-08-23
