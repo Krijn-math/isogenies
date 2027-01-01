@@ -1,7 +1,8 @@
+qlahoti: faster ideal-to-isogeny translation via hurwitz gcds;;;kaizhan lin, yunlei zhao;;;2026/3721;;;last_week;;;none;;;2026-12-31
 direct-box zero-shell elliptic curve logarithms and quartic-jet crossovers;;;nick sullivan;;;2026/3711;;;last_week;;;none;;;2026-12-30
 glapoty and gt-pegasis: gram matrix methods for constant-time-friendly ideal-to-isogeny translation with short chains;;;hyeonhak kim, sunyeop kim, won kim, hanbeom shin;;;2026/3657;;;last_week;;;none;;;2026-12-27
 qlapoti+ and more: optimizing isogeny-based signatures;;;yi-fu lai;;;2026/1640;;;last_week;;;none;;;2026-12-26
-fastpoké-4d: efficient and secure public-key encryption via four-dimensional isogenies;;;jianming lin, kaizhan lin, saiyu wang, chang-an zhao, yuhao zheng;;;2026/3344;;;last_week;;;none;;;2026-12-25
+fastpoké-4d: efficient and secure public-key encryption via four-dimensional isogenies;;;jianming lin, kaizhan lin, saiyu wang, chang-an zhao, yuhao zheng;;;2026/3344;;;last_month;;;none;;;2026-12-25
 a qrom security proof of (a variant of) sqisign;;;marius a. aardal, andrea basso, luca de feo, aparna gupte, sikhar patranabis;;;2026/3614;;;last_month;;;none;;;2026-12-24
 compact sqisign verification for post-quantum firmware updates on arm cortex-m33 and cortex-m4 microcontrollers;;;nikita kuropatkin, milos drutarovsky;;;2026/3610;;;last_month;;;none;;;2026-12-24
 attaching edges in the supersingular isogeny spine;;;adam shokokani;;;2026/3574;;;last_month;;;none;;;2026-12-23
@@ -29,7 +30,7 @@ eℓℓpoly: on ℓ−polynomials for isogeny-based cryptography and zk-snarks;;
 space-efficient quantum algorithm for the csidh group action;;;xiuyu qiu, wei yu, kunpeng wang, jinkun xu, kaixian tang;;;2026/3238;;;last_month;;;none;;;2026-12-07
 an improvement to the klpt2 algorithm;;;abel laval;;;2026/2862;;;last_month;;;none;;;2026-12-05
 nacre: non-transferable anonymous credentials with optional anonymity revocation from supersingular elliptic-curve isogenies;;;paulo l. barreto, lucas c. cardoso, dustin ray, marcos a. simplicio jr.;;;2026/3203;;;last_month;;;none;;;2026-12-04
-qt-klpt^2: shorter isogeny chains in dimension two from qlapoti-type norm equations;;;jonathan komada eriksen, riccardo invernizzi, frederik vercauteren;;;2026/3108;;;last_month;;;none;;;2026-12-02
+qt-klpt^2: shorter isogeny chains in dimension two from qlapoti-type norm equations;;;jonathan komada eriksen, riccardo invernizzi, frederik vercauteren;;;2026/3108;;;last_year;;;none;;;2026-12-02
 isogeny transports of the boneh-franklin map: fibre distributions and explicit inversion;;;daniil sizikov, david kumallagov;;;2026/3097;;;last_year;;;none;;;2026-11-28
 cryptanalysis of higher-dimensional module actions via twisting and genus theory;;;jonathan komada eriksen, riccardo invernizzi, alessandro sferlazza, parsa tasbihgou, frederik vercauteren;;;2026/3096;;;last_year;;;none;;;2026-11-28
 principally polarized superspecial surfaces over prime fields: counts and isogeny graphs;;;bin wang, wei yu, tingyu xing, song tian, kunpeng wang;;;2026/3018;;;last_year;;;none;;;2026-11-24
@@ -57,7 +58,6 @@ computing endomorphisms of superspecial principally polarized abelian surfaces i
 superspecial points on humbert surfaces and the probability of (n,n)-splitting;;;tanush shaska;;;2026/2522;;;last_year;;;none;;;2026-10-17
 power analysis on sqisign via ideal reconstruction from quaternion leakages;;;won kim, jaeho jeon, jeonghwan lee, suseong lee, young-sik kim, changmin lee;;;2026/2508;;;last_year;;;none;;;2026-10-16
 efficient two-dimensional representation evaluation via dual isogenies with applications to isogeny-based cryptography;;;jianming lin, saiyu wang, chang-an zhao, yuhao zheng;;;2026/2506;;;last_year;;;none;;;2026-10-16
-a note on splittings and endomorphisms;;;péter kutas, min-yi shen;;;2026/1198;;;last_year;;;none;;;2026-10-12
 rapid mixing in superspecial isogeny graphs;;;maria corte-real santos, harun kır, olivier taïbi, benjamin wesolowski;;;2026/2429;;;last_year;;;none;;;2026-10-09
 rm-klpt: algebraic pathfinding for superspecial abelian surfaces with maximal real multiplication;;;mingjie chen, thomas decru, péter kutas, mickaël montessinos, sebastian a. spindler, nicolas swanson;;;2026/2427;;;last_year;;;none;;;2026-10-09
 the graded monoidal action for cryptography;;;jonathan komada eriksen, emil august hovd olaisen;;;2026/2380;;;last_year;;;none;;;2026-10-06
