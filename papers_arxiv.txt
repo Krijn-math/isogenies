@@ -1,3 +1,5 @@
+unipotent brauer groups of abelian varieties: the supersingular staircase and low-dimensional classifications;;;yuan yang;;;2612.50638;;;last_week;;;none;;;2026-12-31
+explicit adelic index and local congruence bounds for abelian varieties of gl_2-type;;;junyun chen;;;2612.49784;;;last_week;;;none;;;2026-12-31
 exact isogeny-quotient rigidity and a marked mordell--weil atlas for selected rank-two elliptic curves (n ≤ 250{,}000{,}000{,}000);;;toni mladenovski, mihail mladenski;;;2612.45885;;;last_week;;;none;;;2026-12-29
 commensurability of lattices in the plane;;;maxwell forst, lenny fukshansky, evelyne knight;;;2612.45695;;;last_week;;;none;;;2026-12-29
 the l-function as a one-way function: arithmetic and quantum approaches;;;eleni agathocleous, doyon kim, tian wang;;;2612.44897;;;last_week;;;none;;;2026-12-28
@@ -96,5 +98,3 @@ automorphisms of twisted chevalley groups of type {}² a₃ and {}² a₄ over l
 frobenius alexander quandles, knot colorings, and isogeny classes of abelian varieties over finite fields;;;wontae hwang;;;2609.02278;;;last_year;;;none;;;2026-09-02
 bounding selmer groups of superelliptic jacobians via class groups;;;pengfei wang;;;2609.02173;;;last_year;;;none;;;2026-09-02
 universal murmuration and hecke augmentation i: powers;;;shenghao hua, chung pang mok;;;2609.00777;;;last_year;;;none;;;2026-09-01
-the arithmetic of critical values ii: critical elliptic curves;;;francesco naccarato;;;2608.29836;;;last_year;;;none;;;2026-08-30
-on supersingular isogeny graphs of drinfeld modules;;;nikola veselinov;;;2608.29812;;;last_year;;;none;;;2026-08-30
