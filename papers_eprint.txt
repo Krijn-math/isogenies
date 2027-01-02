@@ -1,7 +1,9 @@
+glapoty and gt-pegasis: gram matrix methods for constant-time-friendly ideal-to-isogeny translation with short chains;;;hyeonhak kim, sunyeop kim, won kim, hanbeom shin;;;2026/3657;;;last_week;;;none;;;2027-01-02
+gi-qlapoti: improved ideal-to-isogeny translation with gaussian integer coefficients;;;zheng xu, keteng huang, yi ouyang, wei wei;;;2026/3725;;;last_week;;;none;;;2026-12-31
+flapoti: a new algorithm for ideal-to-isogeny translation with fixed ideal;;;zheng xu, keteng huang, yi ouyang, wei wei, guizhen zhu;;;2026/3724;;;last_week;;;none;;;2026-12-31
 qlahoti: faster ideal-to-isogeny translation via hurwitz gcds;;;kaizhan lin, yunlei zhao;;;2026/3721;;;last_week;;;none;;;2026-12-31
 direct-box zero-shell elliptic curve logarithms and quartic-jet crossovers;;;nick sullivan;;;2026/3711;;;last_week;;;none;;;2026-12-30
-glapoty and gt-pegasis: gram matrix methods for constant-time-friendly ideal-to-isogeny translation with short chains;;;hyeonhak kim, sunyeop kim, won kim, hanbeom shin;;;2026/3657;;;last_week;;;none;;;2026-12-27
-qlapoti+ and more: optimizing isogeny-based signatures;;;yi-fu lai;;;2026/1640;;;last_week;;;none;;;2026-12-26
+qlapoti+ and more: optimizing isogeny-based signatures;;;yi-fu lai;;;2026/1640;;;last_month;;;none;;;2026-12-26
 fastpoké-4d: efficient and secure public-key encryption via four-dimensional isogenies;;;jianming lin, kaizhan lin, saiyu wang, chang-an zhao, yuhao zheng;;;2026/3344;;;last_month;;;none;;;2026-12-25
 a qrom security proof of (a variant of) sqisign;;;marius a. aardal, andrea basso, luca de feo, aparna gupte, sikhar patranabis;;;2026/3614;;;last_month;;;none;;;2026-12-24
 compact sqisign verification for post-quantum firmware updates on arm cortex-m33 and cortex-m4 microcontrollers;;;nikita kuropatkin, milos drutarovsky;;;2026/3610;;;last_month;;;none;;;2026-12-24
@@ -34,7 +36,6 @@ qt-klpt^2: shorter isogeny chains in dimension two from qlapoti-type norm equati
 isogeny transports of the boneh-franklin map: fibre distributions and explicit inversion;;;daniil sizikov, david kumallagov;;;2026/3097;;;last_year;;;none;;;2026-11-28
 cryptanalysis of higher-dimensional module actions via twisting and genus theory;;;jonathan komada eriksen, riccardo invernizzi, alessandro sferlazza, parsa tasbihgou, frederik vercauteren;;;2026/3096;;;last_year;;;none;;;2026-11-28
 principally polarized superspecial surfaces over prime fields: counts and isogeny graphs;;;bin wang, wei yu, tingyu xing, song tian, kunpeng wang;;;2026/3018;;;last_year;;;none;;;2026-11-24
-algorithms for solving the isogeny problem with orientations;;;maria corte-real santos, arthur herlédan le merdy, joseph macula, michael meyer, travis morrison, eli orvis;;;2026/1219;;;last_year;;;none;;;2026-11-22
 generic construction of public-key encryption with bidirectional keyword search;;;riku matsui, keita emura;;;2026/2945;;;last_year;;;none;;;2026-11-19
 eclipse: strongly unforgeable isogeny signatures from the prime-degree variant of prism;;;dustin ray;;;2026/2312;;;last_year;;;none;;;2026-11-13
 a new class of prfs and efficient vrfs from isogeny-based group actions;;;junbo yang, willy susilo, dung hoang duong, partha sarathi roy, yannan li, kazuhide fukushima, shinsaku kiyomoto;;;2026/2856;;;last_year;;;none;;;2026-11-10
@@ -97,4 +98,3 @@ algebraic modelings of the supersingular isogeny problem;;;alessio caminata, and
 elliptic extraction and pushable hints for higher-dimensional sqisign;;;anis bkakria;;;2026/1337;;;last_year;;;none;;;2026-06-29
 decomposition of compressions on elliptic curves and point recovery;;;robert dryło;;;2026/1299;;;last_year;;;none;;;2026-06-22
 barriers for transparent algebraic generation of hard supersingular curves;;;anis bkakria;;;2026/1278;;;last_year;;;none;;;2026-06-17
-a post-quantum commitment scheme from richelot isogeny walks on superspecial genus-2 jacobians;;;nouhou abdou idris, mustapha hedabou;;;2026/1199;;;last_year;;;none;;;2026-06-08
